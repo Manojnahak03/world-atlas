@@ -1,0 +1,93 @@
+[
+  {
+    "id": 0,
+    "countryName": "World",
+    "capital": "Earth",
+    "population": "8.1 billion",
+    "interestingFact": "Earth is the only known planet that supports life."
+  },
+  {
+    "id": 1,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": "1.4 billion",
+    "interestingFact": "India is the world’s largest democracy and home to the Taj Mahal."
+  },
+  {
+    "id": 2,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": "333 million",
+    "interestingFact": "The U.S. has the world’s largest economy."
+  },
+  {
+    "id": 3,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": "125 million",
+    "interestingFact": "Japan is made up of over 6,800 islands."
+  },
+  {
+    "id": 4,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": "26 million",
+    "interestingFact": "Australia is the only country that is also a continent."
+  },
+  {
+    "id": 5,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": "39 million",
+    "interestingFact": "Canada has more lakes than any other country in the world."
+  },
+  {
+    "id": 6,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": "216 million",
+    "interestingFact": "Brazil is home to the Amazon Rainforest, the largest tropical rainforest on Earth."
+  },
+  {
+    "id": 7,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": "68 million",
+    "interestingFact": "France is the most visited country in the world."
+  },
+  {
+    "id": 8,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": "84 million",
+    "interestingFact": "Germany is known for its engineering and is home to famous car brands like BMW and Mercedes-Benz."
+  },
+  {
+    "id": 9,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": "1.4 billion",
+    "interestingFact": "The Great Wall of China is over 21,000 kilometers long."
+  },
+  {
+    "id": 10,
+    "countryName": "South Africa",
+    "capital": "Pretoria (administrative)",
+    "population": "62 million",
+    "interestingFact": "South Africa has three capitals: Pretoria, Cape Town, and Bloemfontein."
+  },
+  {
+    "id": 11,
+    "countryName": "Italy",
+    "capital": "Rome",
+    "population": "59 million",
+    "interestingFact": "Italy is home to the most UNESCO World Heritage Sites in the world."
+  },
+  {
+    "id": 12,
+    "countryName": "United Kingdom",
+    "capital": "London",
+    "population": "67 million",
+    "interestingFact": "The UK has had a constitutional monarchy for over 1,000 years."
+  }
+]
